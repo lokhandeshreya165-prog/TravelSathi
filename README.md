@@ -102,10 +102,11 @@ npx playwright test --reporter=list
 ```
 
 ---
-
+<!--
 ## Documentation
 - [Project Architecture](PROJECT_ARCHITECTURE.md)
 - [Implementation Plan](IMPLEMENTATION_PLAN.md)
 - [Database Schema](DATABASE_SCHEMA.md)
 - [API Documentation](API_DOCUMENTATION.md)
 - [AWS Deployment Guide](docs/AWS_DEPLOYMENT.md)
+-->
