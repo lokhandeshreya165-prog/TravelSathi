@@ -44,3 +44,10 @@ test-results/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Doc file
+.API_DOCUMENTATION.md
+.DATABASE_SCHEMA.md
+.docker-compose.yml
+.IMPLEMENTATION_PLAN.md
+.PROJECT_ARCHITECTURE.md
